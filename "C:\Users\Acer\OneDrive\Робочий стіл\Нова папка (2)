@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400">
+  <rect width="100%" height="100%" fill="#0b0d10"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#4da3ff" font-family="Arial" font-size="40">/img/placeholder.svg</text>
+</svg>
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мій сайт</title>
+  <meta name="description" content="Мій перший статичний сайт на HTML, CSS і JavaScript.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🌐</text></svg>">
+  <meta property="og:title" content="Мій сайт">
+  <meta property="og:description" content="Легкий старт: статичний сайт без фреймворків.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row">
+      <a class="logo" href="#">Мій<span>Сайт</span></a>
+      <nav class="nav" id="nav">
+        <a href="#about">Про мене</a>
+        <a href="#features">Переваги</a>
+        <a href="#contact">Контакти</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">≡</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Привіт! Це мій перший сайт</h1>
+      <p class="lead">Простий, швидкий і безкоштовний хостинг. Зроблено на чистому HTML/CSS/JS.</p>
+      <a class="btn" href="#contact">Зв'язатися</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="about" class="stack">
+      <h2>Про мене</h2>
+      <p>Напиши тут кілька речень про себе, проєкт чи бізнес. Додай фото в папку <code>/img</code> і встав посилання в HTML.</p>
+    </section>
+
+    <section id="features" class="grid">
+      <article>
+        <h3>Швидко</h3>
+        <p>Статичні сторінки вантажаться миттєво і добре індексуються пошуковиками.</p>
+      </article>
+      <article>
+        <h3>Просто</h3>
+        <p>Лише три файли: <code>index.html</code>, <code>style.css</code>, <code>script.js</code>.</p>
+      </article>
+      <article>
+        <h3>Гнучко</h3>
+        <p>Повний контроль над розміткою, стилями і скриптами.</p>
+      </article>
+    </section>
+
+    <section id="contact" class="stack">
+      <h2>Контакти</h2>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <p>Соцмережі: <a href="#" aria-disabled="true">Instagram</a> · <a href="#" aria-disabled="true">Facebook</a></p>
+      <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+        <label>Ім'я <input name="name" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Повідомлення <textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Надіслати</button>
+      </form>
+      <p class="note">Підстав свій endpoint у атрибуті <code>action</code> форми або видали її.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © <span id="year"></span> Моє ім’я · Зроблено з ❤️
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+# Стартовий проєкт статичного сайту
+
+## Структура
+- `index.html` — розмітка
+- `style.css` — стилі
+- `script.js` — JS (необов'язково)
+- `img/` — зображення (клади свої файли сюди)
+
+## Локальний перегляд
+Відкрий `index.html` у браузері **або** запусти локальний сервер:
+
+### macOS / Linux (Python вже встановлено)
+```bash
+cd path/to/my-site
+python3 -m http.server 8000
+# Відкрий http://localhost:8000
+```
+
+### Windows (PowerShell, якщо є Python)
+```powershell
+cd path\to\my-site
+python -m http.server 8000
+# Відкрий http://localhost:8000
+```
+
+## Публікація варіант 1 — GitHub Pages
+1. Створи публічний репозиторій `username.github.io` на GitHub.
+2. Завантаж файли з цієї папки у репозиторій (через веб-інтерфейс або git).
+3. Зайди на `https://username.github.io`.
+
+Або будь-який репозиторій + включи Pages у Settings → Pages (джерело: `main` / `/root`).
+
+## Публікація варіант 2 — Netlify (drag & drop)
+1. Увійди на Netlify.
+2. На головній сторінці перетягни папку проєкту — сервіс сам збілдить і дасть URL.
+3. У розділі Domain settings можна підключити свій домен.
+
+## Публікація варіант 3 — Vercel (через Git)
+1. Залий код у GitHub.
+2. На Vercel натисни «New Project» → імпортуй репозиторій.
+3. Framework: **Other** (статичний сайт). Deploy.
+
+## Домен і HTTPS
+- Придбай домен у будь-якого реєстратора.
+- Підключи до свого хостингу (CNAME/A-записи) — дивись інструкції провайдера.
+- SSL (https) — зазвичай автоматично (Let’s Encrypt) у Netlify/Vercel/GitHub Pages.
+
+## Де редагувати файли
+Рекомендую редактор **VS Code**. Відкрий папку з проєктом і редагуй файли праворуч.
+// Рік у футері
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Мобільне меню
+const burger = document.getElementById('burger');
+const nav = document.getElementById('nav');
+if (burger && nav) {
+  burger.addEventListener('click', () => nav.classList.toggle('open'));
+}
+/* Базові змінні теми */
+:root {
+  --bg: #0b0d10;
+  --card: #12151a;
+  --text: #e6e9ee;
+  --muted: #a0a7b4;
+  --brand: #4da3ff;
+  --radius: 14px;
+}
+
+/* Скидання */
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 80% -20%, #143b63, transparent 50%), var(--bg);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+/* Утиліти */
+.container { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.stack > * + * { margin-top: 12px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 32px 0; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+
+/* Хедер */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(11,13,16,0.7); backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.logo { font-weight: 800; text-decoration: none; color: var(--text); letter-spacing: 0.3px; }
+.logo span { color: var(--brand); }
+.nav a { color: var(--muted); text-decoration: none; margin-left: 14px; }
+.nav a:hover { color: var(--text); }
+.burger { display: none; background: none; border: 1px solid rgba(255,255,255,0.12); color: var(--text); padding: 6px 10px; border-radius: 8px; }
+@media (max-width: 720px) {
+  .nav { display: none; }
+  .burger { display: block; }
+  .nav.open { display: block; position: absolute; right: 20px; top: 56px; background: var(--card); padding: 10px 12px; border-radius: 10px; }
+  .nav.open a { display: block; margin: 8px 0; }
+}
+
+/* Хіро */
+.hero { padding: 56px 0 32px; text-align: center; }
+.hero .lead { color: var(--muted); max-width: 680px; margin: 10px auto 20px; }
+.btn {
+  display: inline-block; padding: 12px 18px; border-radius: 999px;
+  background: var(--brand); color: #001733; text-decoration: none; font-weight: 700;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+.btn:hover { filter: brightness(1.1); }
+
+/* Контент */
+section { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius); padding: 20px; }
+article { background: var(--card); border-radius: var(--radius); padding: 16px; border: 1px solid rgba(255,255,255,0.06); }
+
+/* Форма */
+.contact-form { display: grid; gap: 12px; margin-top: 8px; }
+.contact-form input, .contact-form textarea {
+  width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.16);
+  background: #0f1216; color: var(--text);
+}
+.contact-form button { justify-self: start; }
+
+/* Футер */
+.site-footer { margin: 32px 0; color: var(--muted); text-align: center; }
